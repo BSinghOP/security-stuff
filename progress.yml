@@ -1,0 +1,13 @@
+# Lab log. One entry per solved lab. Claude Code appends here when you say "done <lab>".
+# Fields:
+#   date:     YYYY-MM-DD
+#   platform: portswigger | thm | htb | flaws | pwnedlabs | juiceshop | crapi | other
+#   topic:    auth | access-control | sqli | xss | csrf | ssrf | jwt | oauth | graphql | api | linux-privesc | cloud | recon | llm | other
+#   level:    apprentice | practitioner | expert | easy | medium | hard
+#   lab:      exact lab name
+#   writeup:  path to writeup file, or null
+#   time_min: minutes spent (optional)
+
+start_date: 2026-12-05
+
+labs: []
