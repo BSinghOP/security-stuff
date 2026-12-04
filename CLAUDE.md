@@ -10,6 +10,7 @@ This is BSingh's security learning portfolio. He is learning offensive security 
 
 ## Logging progress (do this every time)
 When he says "done <lab>" (or similar):
+0. Before committing, run `git pull --rebase origin main`.
 1. Append an entry to `labs:` in `progress.yml` with date (today, IST), platform, topic, level, lab name, writeup path (or null), and time_min if he gives it. Ask only for fields you can't infer.
 2. Run `python3 scripts/update_stats.py`.
 3. Commit with message `log: <lab name>` and push to `main`.
