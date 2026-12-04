@@ -14,12 +14,22 @@ Full-stack developer (React, Node.js, MySQL) learning offensive security: web Ap
 ## Progress
 
 <!-- STATS:START -->
-**Week 0/10:** Not started  
-_Updated 2026-12-04_
+**Week 1/10:** Auth, access control, SQLi, XSS  
+_Updated 2026-12-05_
 
 | Labs solved | Writeups | Last 7 days | Streak | Hours logged |
 |---|---|---|---|---|
-| 0 | 0 | 0 | 0 days | 0.0 |
+| 1 | 1 | 1 | 1 days | 0.0 |
+
+| Topic | Labs |
+|---|---|
+| auth | 1 |
+
+**By platform:** portswigger 1
+
+**Recent:**
+
+- 2026-12-05 · portswigger · Username enumeration via different responses ([writeup](writeups/portswigger/auth-username-enumeration-diff-responses.md))
 
 <!-- STATS:END -->
 

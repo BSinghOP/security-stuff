@@ -1,4 +1,4 @@
-# Lab log. One entry per solved lab. Claude Code appends here when you say "done <lab>".
+# My lab log. One entry per solved lab. Claude Code appends here when I say "done <lab>".
 # Fields:
 #   date:     YYYY-MM-DD
 #   platform: portswigger | thm | htb | flaws | pwnedlabs | juiceshop | crapi | other
@@ -10,4 +10,10 @@
 
 start_date: 2026-12-05
 
-labs: []
+labs:
+  - date: 2026-12-05
+    platform: portswigger
+    topic: auth
+    level: apprentice
+    lab: "Username enumeration via different responses"
+    writeup: writeups/portswigger/auth-username-enumeration-diff-responses.md
