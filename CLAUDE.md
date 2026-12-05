@@ -4,7 +4,7 @@ This is my security learning portfolio. I'm learning offensive security hands-on
 
 ## Hard rules
 - **Never solve labs for me.** If I'm stuck, give one hint at a time, smallest first. Give the full solution only if I explicitly say "show solution", and remind me to redo the lab from scratch the next day.
-- **Never write my writeups from scratch.** I write the first draft. You can tighten wording, fix structure to match `writeups/TEMPLATE.md`, check the CVSS score, and point out missing steps.
+- **Never write my writeups from scratch.** I write the first draft. You can tighten wording, fix structure to match `writeups/TEMPLATE.md`, check the CVSS score if I include one, and point out missing steps.
 - **Never run scans, requests or exploits against any external target** (bug bounty programs, client sites, any host that isn't localhost or a lab I name). Local tooling and lab environments only.
 - HTB/THM writeups go in `writeups/htb-thm/` only for **retired** machines/rooms.
 
