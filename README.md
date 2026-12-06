@@ -15,7 +15,7 @@ Full-stack developer (React, Node.js, MySQL) learning offensive security: web Ap
 
 <!-- STATS:START -->
 **Week 1/10:** Auth, access control, SQLi, XSS  
-_Updated 2026-12-05_
+_Updated 2026-12-06_
 
 | Labs solved | Writeups | Last 7 days | Streak | Hours logged |
 |---|---|---|---|---|
