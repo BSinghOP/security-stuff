@@ -17,3 +17,11 @@ labs:
     level: apprentice
     lab: "Username enumeration via different responses"
     writeup: writeups/portswigger/auth-username-enumeration-diff-responses.md
+
+  - date: 2026-12-07
+    platform: portswigger
+    topic: auth
+    level: apprentice
+    lab: "2FA simple bypass"
+    writeup: writeups/portswigger/auth-2fa-simple-bypass.md
+    time_min: 15

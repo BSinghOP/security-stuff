@@ -19,16 +19,17 @@ _Updated 2026-12-07_
 
 | Labs solved | Writeups | Last 7 days | Streak | Hours logged |
 |---|---|---|---|---|
-| 1 | 1 | 1 | 0 days | 0.0 |
+| 2 | 2 | 2 | 1 days | 0.2 |
 
 | Topic | Labs |
 |---|---|
-| auth | 1 |
+| auth | 2 |
 
-**By platform:** portswigger 1
+**By platform:** portswigger 2
 
 **Recent:**
 
+- 2026-12-07 · portswigger · 2FA simple bypass ([writeup](writeups/portswigger/auth-2fa-simple-bypass.md))
 - 2026-12-05 · portswigger · Username enumeration via different responses ([writeup](writeups/portswigger/auth-username-enumeration-diff-responses.md))
 
 <!-- STATS:END -->
