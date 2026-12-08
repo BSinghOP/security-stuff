@@ -1,8 +1,8 @@
 # My lab log. One entry per solved lab. Claude Code appends here when I say "done <lab>".
 # Fields:
 #   date:     YYYY-MM-DD
-#   platform: portswigger | thm | htb | flaws | pwnedlabs | juiceshop | crapi | other
-#   topic:    auth | access-control | sqli | xss | csrf | ssrf | jwt | oauth | graphql | api | linux-privesc | cloud | recon | llm | other
+#   platform: portswigger | thm | htb | flaws | overthewire | pwnedlabs | juiceshop | crapi | other
+#   topic:    auth | access-control | sqli | xss | csrf | ssrf | jwt | oauth | graphql | api | linux | linux-privesc | cloud | recon | llm | other
 #   level:    apprentice | practitioner | expert | easy | medium | hard
 #   lab:      exact lab name
 #   writeup:  path to writeup file, or null
@@ -33,3 +33,10 @@ labs:
     lab: "2FA simple bypass"
     writeup: writeups/portswigger/auth-2fa-simple-bypass.md
     time_min: 15
+
+  - date: 2026-12-08
+    platform: overthewire
+    topic: linux
+    level: easy
+    lab: "Bandit levels 0-2"
+    writeup: null

@@ -19,18 +19,20 @@ _Updated 2026-12-08_
 
 | Labs solved | Writeups | Last 7 days | Streak | Hours logged |
 |---|---|---|---|---|
-| 2 | 2 | 2 | 1 days | 0.2 |
+| 3 | 2 | 3 | 2 days | 0.2 |
 
 **Courses:** roadmap.sh Burp Suite 1/6 modules
 
 | Topic | Labs |
 |---|---|
 | auth | 2 |
+| linux | 1 |
 
-**By platform:** portswigger 2
+**By platform:** portswigger 2 · overthewire 1
 
 **Recent:**
 
+- 2026-12-08 · overthewire · Bandit levels 0-2
 - 2026-12-07 · portswigger · 2FA simple bypass ([writeup](writeups/portswigger/auth-2fa-simple-bypass.md))
 - 2026-12-05 · portswigger · Username enumeration via different responses ([writeup](writeups/portswigger/auth-username-enumeration-diff-responses.md))
 
