@@ -10,6 +10,14 @@
 
 start_date: 2026-12-05
 
+# Courses: log a module when it's finished (not every lesson). Shown separately from lab stats.
+courses:
+  - name: "roadmap.sh Burp Suite"
+    total_modules: 6
+    modules_done:
+      - date: 2026-12-08
+        module: "Getting Started"
+
 labs:
   - date: 2026-12-05
     platform: portswigger

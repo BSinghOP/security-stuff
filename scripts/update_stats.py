@@ -60,6 +60,12 @@ def main() -> None:
         "",
     ]
 
+    courses = data.get("courses") or []
+    if courses:
+        lines.append("**Courses:** " + " · ".join(
+            f"{c['name']} {len(c.get('modules_done') or [])}/{c['total_modules']} modules" for c in courses))
+        lines.append("")
+
     by_topic = Counter(e.get("topic", "other") for e in labs)
     if by_topic:
         lines += ["| Topic | Labs |", "|---|---|"]
