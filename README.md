@@ -21,7 +21,7 @@ _Updated 2026-12-14_
 |---|---|---|---|---|
 | 3 | 2 | 1 | 0 days | 0.2 |
 
-**Courses:** roadmap.sh Burp Suite 1/6 modules
+**Courses:** roadmap.sh Burp Suite 3/6 modules
 
 | Topic | Labs |
 |---|---|
