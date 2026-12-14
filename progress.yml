@@ -17,6 +17,10 @@ courses:
     modules_done:
       - date: 2026-12-08
         module: "Getting Started"
+      - date: 2026-12-08
+        module: "HTTP Traffic Essentials"
+      - date: 2026-12-11
+        module: "Manual Testing Tools"
 
 labs:
   - date: 2026-12-05
