@@ -15,11 +15,11 @@ Full-stack developer (React, Node.js, MySQL) learning offensive security: web Ap
 
 <!-- STATS:START -->
 **Week 2/10:** Auth, access control, SQLi, XSS  
-_Updated 2026-12-14_
+_Updated 2026-12-15_
 
 | Labs solved | Writeups | Last 7 days | Streak | Hours logged |
 |---|---|---|---|---|
-| 3 | 2 | 1 | 0 days | 0.2 |
+| 3 | 2 | 0 | 0 days | 0.2 |
 
 **Courses:** roadmap.sh Burp Suite 3/6 modules
 
