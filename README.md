@@ -14,8 +14,8 @@ Full-stack developer (React, Node.js, MySQL) learning offensive security: web Ap
 ## Progress
 
 <!-- STATS:START -->
-**Week 2/10:** Auth, access control, SQLi, XSS  
-_Updated 2026-12-18_
+**Week 3/10:** CSRF, SSRF, Juice Shop + audit checklist  
+_Updated 2026-12-19_
 
 | Labs solved | Writeups | Last 7 days | Streak | Hours logged |
 |---|---|---|---|---|
