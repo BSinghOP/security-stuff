@@ -14,8 +14,8 @@ Full-stack developer (React, Node.js, MySQL) learning offensive security: web Ap
 ## Progress
 
 <!-- STATS:START -->
-**Week 4/10:** Linux privesc + VPS hardening  
-_Updated 2027-01-01_
+**Week 5/10:** JWT, OAuth, GraphQL, API + sample report  
+_Updated 2027-01-02_
 
 | Labs solved | Writeups | Last 7 days | Streak | Hours logged |
 |---|---|---|---|---|
